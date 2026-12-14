@@ -16,14 +16,14 @@
     "@sanity/icons": "^3.7.4",
     "@sanity/image-url": "^2.1.1",
     "@sanity/structure": "^2.36.2",
-    "@sanity/vision": "^5.23.0",
+    "@sanity/vision": "^7.0.0",
     "gray-matter": "latest",
     "next": "16.4.5",
     "next-mdx-remote": "latest",
     "next-sanity": "^12.4.0",
     "react": "latest",
     "react-dom": "latest",
-    "sanity": "^5.23.0",
+    "sanity": "^7.0.0",
     "styled-components": "^6.4.1"
   },
   "devDependencies": {
