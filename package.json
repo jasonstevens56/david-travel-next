@@ -18,7 +18,7 @@
     "@sanity/structure": "^2.36.2",
     "@sanity/vision": "^5.23.0",
     "gray-matter": "latest",
-    "next": "16.4.1",
+    "next": "16.4.5",
     "next-mdx-remote": "latest",
     "next-sanity": "^12.4.0",
     "react": "latest",
