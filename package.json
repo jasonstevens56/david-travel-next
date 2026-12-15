@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "npm audit --json || true; next build",
+    "build": "next build",
     "start": "next start",
     "migrate": "python scripts/migrate-wordpress.py wordpress-exports/*.xml",
     "copy-used-images": "python scripts/copy-used-images.py"
