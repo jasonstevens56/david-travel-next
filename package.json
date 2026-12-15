@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:clean": "npm i --legacy-peer-deps --package-lock=false && next build",
     "start": "next start",
     "migrate": "python scripts/migrate-wordpress.py wordpress-exports/*.xml",
     "copy-used-images": "python scripts/copy-used-images.py"
