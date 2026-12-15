@@ -21,7 +21,7 @@
     "gray-matter": "latest",
     "next": "16.4.5",
     "next-mdx-remote": "latest",
-    "next-sanity": "^12.4.0",
+    "next-sanity": "^13.3.3",
     "react": "latest",
     "react-dom": "latest",
     "sanity": "^7.0.0",
